@@ -1,0 +1,1 @@
+pairs of back-to-back bookings: 200, duplicate IDs: 199

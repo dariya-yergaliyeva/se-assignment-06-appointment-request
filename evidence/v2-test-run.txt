@@ -1,0 +1,51 @@
+=== TZ=Asia/Qyzylorda ===
+ok 1 - TC01 normal: valid weekday request is confirmed
+ok 2 - TC02 boundary: today (2026-12-01) is accepted
+ok 3 - TC03 boundary: +30 days (2026-12-31) accepted, +31 days (2027-01-01) rejected
+ok 4 - TC04 rule: Monday 2026-12-07 accepted, Saturday 2026-12-05 rejected
+ok 5 - TC05 invalid input: bad email and missing time give error feedback
+ok 6 - TC06 invalid input: whitespace-only name is rejected
+ok 7 - TC07 repeated operation: same date+time twice -> second rejected
+ok 8 - TC08 repeated operation: 3rd request for same email (any letter case) rejected
+ok 9 - TC09 boundary: reason 200 chars accepted, 201 rejected
+ok 10 - TC10 failure handling: corrupted stored data does not crash, user gets an error
+ok 11 - F1: impossible calendar date 2026-12-32 / 2026-02-30 rejected
+ok 12 - F6: back-to-back bookings get unique sequential ids
+ok 13 - F4: stored JSON that is not an array is reported, not crashed
+ok 14 - F3: email stored trimmed and lower-case
+# pass 14
+# fail 0
+=== TZ=America/New_York ===
+ok 1 - TC01 normal: valid weekday request is confirmed
+ok 2 - TC02 boundary: today (2026-12-01) is accepted
+ok 3 - TC03 boundary: +30 days (2026-12-31) accepted, +31 days (2027-01-01) rejected
+ok 4 - TC04 rule: Monday 2026-12-07 accepted, Saturday 2026-12-05 rejected
+ok 5 - TC05 invalid input: bad email and missing time give error feedback
+ok 6 - TC06 invalid input: whitespace-only name is rejected
+ok 7 - TC07 repeated operation: same date+time twice -> second rejected
+ok 8 - TC08 repeated operation: 3rd request for same email (any letter case) rejected
+ok 9 - TC09 boundary: reason 200 chars accepted, 201 rejected
+ok 10 - TC10 failure handling: corrupted stored data does not crash, user gets an error
+ok 11 - F1: impossible calendar date 2026-12-32 / 2026-02-30 rejected
+ok 12 - F6: back-to-back bookings get unique sequential ids
+ok 13 - F4: stored JSON that is not an array is reported, not crashed
+ok 14 - F3: email stored trimmed and lower-case
+# pass 14
+# fail 0
+=== TZ=Pacific/Auckland ===
+ok 1 - TC01 normal: valid weekday request is confirmed
+ok 2 - TC02 boundary: today (2026-12-01) is accepted
+ok 3 - TC03 boundary: +30 days (2026-12-31) accepted, +31 days (2027-01-01) rejected
+ok 4 - TC04 rule: Monday 2026-12-07 accepted, Saturday 2026-12-05 rejected
+ok 5 - TC05 invalid input: bad email and missing time give error feedback
+ok 6 - TC06 invalid input: whitespace-only name is rejected
+ok 7 - TC07 repeated operation: same date+time twice -> second rejected
+ok 8 - TC08 repeated operation: 3rd request for same email (any letter case) rejected
+ok 9 - TC09 boundary: reason 200 chars accepted, 201 rejected
+ok 10 - TC10 failure handling: corrupted stored data does not crash, user gets an error
+ok 11 - F1: impossible calendar date 2026-12-32 / 2026-02-30 rejected
+ok 12 - F6: back-to-back bookings get unique sequential ids
+ok 13 - F4: stored JSON that is not an array is reported, not crashed
+ok 14 - F3: email stored trimmed and lower-case
+# pass 14
+# fail 0

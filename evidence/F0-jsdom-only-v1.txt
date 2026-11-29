@@ -1,0 +1,2 @@
+Result text: 
+Injected <img> elements in DOM: 0 => safe (rendered as text)

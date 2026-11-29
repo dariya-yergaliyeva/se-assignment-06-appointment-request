@@ -1,0 +1,2 @@
+v1: injected <img> = 2, alert() fired = 2 ['XSS', 'XSS']
+v2: injected <img> = 0, alert() fired = 0 []

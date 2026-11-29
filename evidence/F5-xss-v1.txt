@@ -1,0 +1,3 @@
+Result text: 
+Injected <img> elements in DOM: 0 => safe (rendered as text)
+Injected <img> in #list on page load: 1

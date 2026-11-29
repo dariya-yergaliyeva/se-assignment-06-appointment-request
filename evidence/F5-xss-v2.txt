@@ -1,0 +1,3 @@
+Result text: Request APT-0001 confirmed for <img src=x onerror=alert(1)> on 2026-11-30 at 10:00.
+Injected <img> elements in DOM: 0 => safe (rendered as text)
+Stored payload: <img> in #list = 0 | text: APT-0001: 2026-12-02 10:00 — <img src=x onerror=alert(1)>

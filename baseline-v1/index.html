@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tutor Appointment Request</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 560px; margin: 32px auto; padding: 0 16px; color: #222; }
+    h1 { font-size: 1.4rem; }
+    label { display: block; margin-top: 12px; font-weight: 600; }
+    input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; margin-top: 4px; }
+    button { margin-top: 16px; padding: 10px 16px; cursor: pointer; }
+    #result { margin-top: 16px; padding: 12px; border-radius: 6px; }
+    #result.ok { background: #e6f4ea; color: #1e5e2f; }
+    #result.err { background: #fdecea; color: #8a1c1c; }
+    .note { font-size: .85rem; color: #666; }
+  </style>
+</head>
+<body>
+  <h1>Tutor Appointment Request</h1>
+  <p class="note">Demo with fictional data only. Weekdays, 09:00–16:30, up to 30 days ahead, max 2 requests per email.</p>
+  <form id="form" novalidate>
+    <label for="name">Full name</label>
+    <input id="name" name="name" maxlength="60">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email">
+    <label for="date">Date</label>
+    <input id="date" name="date" type="date">
+    <label for="time">Time slot</label>
+    <select id="time" name="time"><option value="">-- choose --</option></select>
+    <label for="reason">Reason (optional, max 200 chars)</label>
+    <textarea id="reason" name="reason" rows="3"></textarea>
+    <button type="submit">Submit request</button>
+    <button type="button" id="clear">Clear all (demo)</button>
+  </form>
+  <div id="result" role="status" aria-live="polite"></div>
+  <h2>Booked slots</h2>
+  <ul id="list"></ul>
+  <script src="src/validation.js"></script>
+  <script src="src/logic.js"></script>
+  <script src="src/ui.js"></script>
+</body>
+</html>
